@@ -1,0 +1,15 @@
+Dec 17 09:10:01 prod-server sshd[1021]: Accepted password for prajwal from 192.168.1.10 port 51234 ssh2
+Dec 17 09:12:14 prod-server sshd[1045]: Failed password for invalid user admin from 203.0.113.45 port 44120 ssh2
+Dec 17 09:12:16 prod-server sshd[1047]: Failed password for invalid user oracle from 203.0.113.45 port 44122 ssh2
+Dec 17 09:12:18 prod-server sshd[1049]: Failed password for root from 203.0.113.45 port 44125 ssh2
+Dec 17 09:12:20 prod-server sshd[1051]: Failed password for root from 203.0.113.45 port 44128 ssh2
+Dec 17 09:12:22 prod-server sshd[1053]: Failed password for invalid user test from 203.0.113.45 port 44130 ssh2
+Dec 17 09:12:25 prod-server sshd[1055]: Failed password for root from 203.0.113.45 port 44133 ssh2
+Dec 17 09:14:02 prod-server sshd[1088]: Failed password for ubuntu from 198.51.100.77 port 52300 ssh2
+Dec 17 09:14:05 prod-server sshd[1090]: Failed password for ubuntu from 198.51.100.77 port 52302 ssh2
+Dec 17 09:14:08 prod-server sshd[1092]: Failed password for ubuntu from 198.51.100.77 port 52305 ssh2
+Dec 17 09:14:11 prod-server sshd[1094]: Failed password for ubuntu from 198.51.100.77 port 52308 ssh2
+Dec 17 09:14:14 prod-server sshd[1096]: Failed password for ubuntu from 198.51.100.77 port 52310 ssh2
+Dec 17 09:14:18 prod-server sshd[1098]: Accepted password for ubuntu from 198.51.100.77 port 52314 ssh2
+Dec 17 09:18:40 prod-server sshd[1112]: Failed password for prajwal from 192.168.1.15 port 53001 ssh2
+Dec 17 09:19:02 prod-server sshd[1114]: Accepted password for prajwal from 192.168.1.15 port 53002 ssh2

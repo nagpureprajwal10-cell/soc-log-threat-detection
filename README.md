@@ -1,6 +1,3 @@
-# soc-log-threat-detection
-Python-based SOC Log Analysis &amp; SSH Brute-Force Detection Engine with MITRE ATT&amp;CK Mapping and Incident Response Playbook
-
 # SOC Log Analysis & SSH Brute-Force Detection Engine
 
 A lightweight Python-based Security Operations Center (SOC) log analysis tool that parses Linux `/var/log/auth.log` files using regular expressions to detect **SSH brute-force attacks**, identify **potential account compromises** (failed attempts followed by a successful login), map findings to **MITRE ATT&CK**, and export structured JSON/CSV incident triage reports.

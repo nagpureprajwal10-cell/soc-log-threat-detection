@@ -1,0 +1,22 @@
+[
+  {
+    "source_ip": "198.51.100.77",
+    "failed_count": 5,
+    "targeted_users": "ubuntu",
+    "successful_login_after_fails": true,
+    "severity": "CRITICAL",
+    "mitre_attack": "T1110.001 (Password Guessing) -> Successful Login",
+    "first_seen": "Dec 17 09:14:02",
+    "last_seen": "Dec 17 09:14:14"
+  },
+  {
+    "source_ip": "203.0.113.45",
+    "failed_count": 6,
+    "targeted_users": "admin, oracle, root, test",
+    "successful_login_after_fails": false,
+    "severity": "HIGH",
+    "mitre_attack": "T1110 (Brute Force)",
+    "first_seen": "Dec 17 09:12:14",
+    "last_seen": "Dec 17 09:12:25"
+  }
+]
